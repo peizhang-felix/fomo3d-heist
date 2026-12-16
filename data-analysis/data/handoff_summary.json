@@ -1,0 +1,321 @@
+{
+ "deadline_unix": 1534920676,
+ "deadline_utc": "2018-08-22T06:51:16+00:00",
+ "last_purchase": {
+  "height": 6191896,
+  "unix": 1534920502,
+  "seconds_left_after_purchase": 174,
+  "keys_bought": 1.0029999999571946,
+  "eth_in": 0.005508259923856039,
+  "gas_price_gwei": 11.00001,
+  "tx_fee_eth": 0.00229318308471
+ },
+ "blocks_after_purchase_before_deadline": 12,
+ "first_open_block": 6191897,
+ "last_open_block": 6191908,
+ "jam_blocks": [
+  6191898,
+  6191899,
+  6191900,
+  6191901,
+  6191902,
+  6191903,
+  6191904,
+  6191905,
+  6191906,
+  6191907,
+  6191908
+ ],
+ "jam_block_count": 11,
+ "jam_calls": 32,
+ "jam_calls_failed": 32,
+ "jam_calls_gas_used_equals_limit": true,
+ "jam_senders": 13,
+ "jam_miners": [
+  [
+   "0x2a5994b501e6a560e727b6c2de5d856396aadd38",
+   "panda_pool"
+  ],
+  [
+   "0x52bc44d5378309ee2abf1539bf71de1b7d7be3b5",
+   "nanopool.org"
+  ],
+  [
+   "0x5a0b54d5dc17e0aadc383d2db43b0a0d3e029c4c",
+   "sparkpool-cn-node-01"
+  ],
+  [
+   "0x5a0b54d5dc17e0aadc383d2db43b0a0d3e029c4c",
+   "sparkpool-cn-node-10"
+  ],
+  [
+   "0xb2930b35844a230f00e51431acae96fe543a0347",
+   "seo4"
+  ],
+  [
+   "0xd9580260be45c3c0c2fb259a82f219b513054012",
+   "gethgo1.10linux"
+  ],
+  [
+   "0xea674fdde714fd979de3edf0f56aa9716b898ec8",
+   "ethermine-asia1-1"
+  ],
+  [
+   "0xea674fdde714fd979de3edf0f56aa9716b898ec8",
+   "ethermine-aws-us1-3"
+  ],
+  [
+   "0xf3b9d2c81f2b24b0fa0acaaa865b7d9ced5fc2fb",
+   ""
+  ]
+ ],
+ "jam_distinct_miner_addresses": 7,
+ "jam_tx_positions": [
+  [
+   18,
+   20
+  ],
+  [
+   30,
+   32,
+   33
+  ],
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   39,
+   40,
+   41,
+   42
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   1,
+   2,
+   3
+  ]
+ ],
+ "jam_gas_limits": [
+  170000,
+  200000,
+  400000,
+  1800000,
+  2200000,
+  2700000,
+  3100000,
+  3300000,
+  3600000,
+  3900000,
+  4200000,
+  4800000
+ ],
+ "jam_gas_price_steps_gwei": [
+  11,
+  14,
+  21,
+  190,
+  501
+ ],
+ "calls_after_deadline": 19,
+ "gas_per_call_after_deadline": [
+  37633
+ ],
+ "mean_block_time_s": 14.24,
+ "mean_gas_limit_jam": 7992953,
+ "cost": {
+  "jam_fee_eth": 19.4342487312,
+  "after_deadline_calls_fee_eth": 0.32311786264281,
+  "eth_usd": 285.15,
+  "eth_usd_source": "Coinbase ETH-USD 1h candle 06:00-07:00 UTC 22 Aug 2018 (close)",
+  "jam_fee_usd": 5541.6760257016795,
+  "prize_eth": 10469.63729216005,
+  "prize_usd": 2985417.0738594383,
+  "prize_to_jam_cost": 538.7209681716153,
+  "per_block_fee_eth": [
+   0.0914,
+   0.0889,
+   0.1617,
+   0.1575,
+   0.147,
+   1.501,
+   1.52,
+   3.9579,
+   4.008,
+   3.8076,
+   3.993
+  ],
+  "campaign_labelled_fee_eth": 72.6317
+ },
+ "congestion_rule": {
+  "theta_gwei": 10,
+  "gamma": 0.8,
+  "pre_purchase_max_clearing_gwei": 5.0,
+  "post_jam_max_clearing_gwei": 9.199999998,
+  "blocks_at_least_94pct_full": 84,
+  "congested_blocks": [
+   6191898,
+   6191899,
+   6191900,
+   6191901,
+   6191902,
+   6191903,
+   6191904,
+   6191905,
+   6191906,
+   6191907,
+   6191908,
+   6191909
+  ]
+ },
+ "sliding_window": {
+  "n": 12,
+  "k": 6,
+  "period_start": 6191897,
+  "initial_deadline_block": 6191908,
+  "extended_deadline_block": 6191915,
+  "extra_blocks": 7,
+  "extra_seconds": 82,
+  "buy_txs_inside_extension": 62,
+  "buy_txs_inside_extension_with_enough_gas": 54,
+  "first_buy_with_enough_gas": {
+   "height": 6191909,
+   "timestamp_utc": "2018-08-22T06:51:17.000000Z",
+   "seconds_after_deadline": 1,
+   "tx_index": 7,
+   "tx_hash": "0x924484d35e1ff813df41c1196f46207375be5fdcb005369a2407a764c375a236",
+   "sender": "0xada1ed8dea59b7b082937460c0863abffbb0484f",
+   "nonce": 7011,
+   "method": "buyXid",
+   "value_eth": 0.005766373963207571,
+   "gas_price_gwei": 196.0,
+   "gas_limit": 800000,
+   "gas_used": 46433,
+   "outcome": "no keys; ETH credited to vault"
+  },
+  "break_even": {
+   "observed_mean": {
+    "cost_per_block_eth": 1.7667,
+    "sliding_window_cap_blocks": 10159,
+    "sliding_window_cap_hours": 40.2,
+    "paper_cap_attack_cost_eth": 93064,
+    "longer_timer_blocks": 5926,
+    "longer_timer_hours": 23.4
+   },
+   "observed_peak": {
+    "cost_per_block_eth": 4.008,
+    "sliding_window_cap_blocks": 4478,
+    "sliding_window_cap_hours": 17.7,
+    "paper_cap_attack_cost_eth": 211123,
+    "longer_timer_blocks": 2612,
+    "longer_timer_hours": 10.3
+   },
+   "theta_floor": {
+    "cost_per_block_eth": 0.0639,
+    "sliding_window_cap_blocks": 280684,
+    "sliding_window_cap_hours": 1110.6,
+    "paper_cap_attack_cost_eth": 3368,
+    "longer_timer_blocks": 163732,
+    "longer_timer_hours": 647.9
+   }
+  }
+ },
+ "earlier_round1_purchases": {
+  "count": 24,
+  "gas_used_min": 200555,
+  "gas_used_median": 382757,
+  "gas_used_max": 382821
+ },
+ "game_txs_before_deadline": [
+  {
+   "height": 6191907,
+   "timestamp_utc": "2018-08-22T06:50:51.000000Z",
+   "seconds_after_deadline": -25,
+   "tx_index": 0,
+   "tx_hash": "0x5e7309de3aab2a36286fc04aebcfadec627bcb4aa89af4dad82001a5993d1be1",
+   "sender": "0x32ad247b94e46bb75cac37b81e6cb53173002370",
+   "nonce": 0,
+   "method": "buyXaddr",
+   "value_eth": 0.00560162042140164,
+   "gas_price_gwei": 5559.7,
+   "gas_limit": 379000,
+   "gas_used": 379000,
+   "outcome": "failed: out of gas"
+  }
+ ],
+ "settlement_retry": {
+  "height": 6191909,
+  "timestamp_utc": "2018-08-22T06:51:17.000000Z",
+  "seconds_after_deadline": 1,
+  "tx_index": 0,
+  "tx_hash": "0xa143a1ee36e1065c3388440ef7e7b38ed41925ca4799c8a4d429fa3ee1966012",
+  "sender": "0x32ad247b94e46bb75cac37b81e6cb53173002370",
+  "nonce": 1,
+  "method": "buyXaddr",
+  "value_eth": 0.00560162042140164,
+  "gas_price_gwei": 5562.2,
+  "gas_limit": 379000,
+  "gas_used": 304750,
+  "outcome": "settled round 1; ETH credited to vault"
+ },
+ "late_buys": {
+  "count": 146,
+  "parked_in_vault": 144,
+  "parked_eth": 125.22961483928947,
+  "max_gas_price_gwei": 5562.2,
+  "within_60_s": 60,
+  "first_round2_purchase": null
+ },
+ "bot_bytecode": {
+  "bytes": 2799,
+  "invalid_opcodes": 7,
+  "timestamp_opcodes": 3,
+  "fomo_getters_called": [
+   "getCurrentRoundInfo()"
+  ]
+ },
+ "attacker_bots": [
+  {
+   "bot": "0xaf1fca749a6625801bb28c93eee763ec346a4eae",
+   "created_utc": "2018-08-15 19:50"
+  },
+  {
+   "bot": "0x4f427bc21334102943c082ace86b5f3974ab76f8",
+   "created_utc": "2018-08-16 22:15"
+  },
+  {
+   "bot": "0x18e1b664c6a2e88b93c1b71f61cbf76a726b7801",
+   "created_utc": "2018-08-18 22:49"
+  }
+ ]
+}

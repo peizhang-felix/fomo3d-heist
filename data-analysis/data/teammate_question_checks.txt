@@ -1,0 +1,35 @@
+== Q1: successful key purchases (onEndTx), gas used by new-player flag ==
+  new_player=0: n=6 gas used min=200,555 max=208,471
+  new_player=1: n=19 gas used min=382,757 max=382,821
+  purchases before the last buy: 24
+== Q1: every game tx with gas limit 379,000 ==
+  6191907 t=  -25s 0x32ad247b nonce=0     buyXaddr  used=379,000 ok=False flags=None
+  6191909 t=   +1s 0x32ad247b nonce=1     buyXaddr  used=304,750 ok=True flags=None
+  6191909 t=   +1s 0xcccccccc nonce=130   buyXaddr  used=33,409 ok=True flags=None
+  6191909 t=   +1s 0xc5528469 nonce=663   buyXaddr  used=48,409 ok=True flags=None
+  6191910 t=  +11s 0xa05c665f nonce=100   buyXaddr  used=48,409 ok=True flags=None
+  6191916 t=  +66s 0x55555551 nonce=1826  buyXaddr  used=48,409 ok=True flags=None
+  gas limits of successful new-player buys: [(439629, 1), (555555, 18)]
+  gas limits of successful returning buys: [(318474, 1), (326095, 1), (535000, 1), (555555, 2), (800000, 1)]
+== Q2: nonce-0 purchases after the deadline ==
+  count: 30  blocks: [(6191911, 3), (6191912, 18), (6191914, 1), (6191924, 8)]
+  values: Counter({1.0: 30})  prices: Counter({500.0: 30})  limits: Counter({600000: 30})  methods: Counter({'buyXid': 30})
+  seconds after deadline: 19 to 184
+  matching 1 ETH / 600k / 500 gwei: 30  blocks: [(6191911, 3), (6191912, 18), (6191914, 1), (6191924, 8)]  outcomes ok: Counter({True: 30})  keys bought: Counter({None: 30})
+== Q3: total fees per block (sum gasUsed x price) ==
+  blocks 880-896: min=0.0178 max=0.1322 mean=0.0603
+  6191897: total=0.0319 stuffing=0.0000 other=0.0319 uncles=0
+  6191898: total=0.1265 stuffing=0.0914 other=0.0351 uncles=0
+  6191899: total=0.1471 stuffing=0.0889 other=0.0582 uncles=0
+  6191900: total=0.1825 stuffing=0.1617 other=0.0208 uncles=0
+  6191901: total=0.1761 stuffing=0.1575 other=0.0186 uncles=0
+  6191902: total=0.1554 stuffing=0.1470 other=0.0084 uncles=0
+  6191903: total=1.5037 stuffing=1.5010 other=0.0027 uncles=0
+  6191904: total=1.5200 stuffing=1.5200 other=0.0000 uncles=0
+  6191905: total=3.9599 stuffing=3.9579 other=0.0020 uncles=0
+  6191906: total=4.0080 stuffing=4.0080 other=0.0000 uncles=0
+  6191907: total=5.9148 stuffing=3.8076 other=2.1071 uncles=0
+  6191908: total=3.9951 stuffing=3.9930 other=0.0021 uncles=0
+  6191909: total=2.1378 stuffing=0.1274 other=2.0104 uncles=0
+  905-908 mean=4.4695  ratio to pre mean=74.1
+  uncle refs in window: 22

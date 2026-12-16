@@ -328,7 +328,7 @@ buyer, so the pot is never sent to address(0).
 
 ## Where the numbers come from
 
-Coder 3's on-chain data for mainnet blocks 6,191,880 to 6,191,970.
+Coder 3's on-chain data for mainnet blocks 6,191,880 to 6,191,970. The scripts and data behind these numbers are in `data-analysis/` (see its own README).
 
 | Quantity | Real | Toy |
 |---|---|---|
@@ -361,6 +361,7 @@ Coder 3's on-chain data for mainnet blocks 6,191,880 to 6,191,970.
 | `test-eip1559/accumulator.test.js` | Part G, on the same chain |
 | `hardhat.eip1559.config.js` | The same chain on EIP-1559 (London) rules, for parts E and G |
 | `figures/*.png` | Figures 1-7 and the appendix screenshots in this README |
+| `data-analysis/` | On-chain data analysis for Section 3 of the report: Python scripts, processed data, raw receipts and figures, with its own README |
 
 ## Simplifications
 
