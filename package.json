@@ -1,0 +1,17 @@
+{
+  "name": "fomo3d-heist",
+  "version": "1.0.0",
+  "description": "Fomo3D block-stuffing attack demo and sliding-window defence (COMP0163)",
+  "scripts": {
+    "test": "echo && echo '===== Part 1 of 2: Berlin chain (2018 fee rules) =====' && hardhat test test/attack.test.js test/defence.test.js test/threshold.test.js test/auction.test.js test/cap.test.js && echo && echo '===== Part 2 of 2: EIP-1559 chain (fee rules since 2021) =====' && hardhat test --config hardhat.eip1559.config.js test-eip1559/eip1559.test.js test-eip1559/accumulator.test.js",
+    "compile": "hardhat compile"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.4",
+    "chai": "^4.5.0",
+    "ethers": "^6.17.0",
+    "hardhat": "^2.30.0"
+  },
+  "private": true
+}
